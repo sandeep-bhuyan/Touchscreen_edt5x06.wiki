@@ -19,18 +19,18 @@ listed below.
 
 1.Mobile phones, smart phones
 
-2. MIDs
 
-3.Netbook
 
-4.Navigation systems, GPS
+2.Netbook
 
-5.Game consoles
+3.Navigation systems, GPS
 
-6.Car applications
+4.Game consoles
 
-7.POS (Point of Sales) devices
+5.Car applications
 
-8.Portable MP3 and MP4 media players
-1. 1. 
-9.Digital cameras
+6.POS (Point of Sales) devices
+
+7.Portable MP3 and MP4 media players
+
+8.Digital cameras
