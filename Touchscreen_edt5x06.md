@@ -1,4 +1,4 @@
-                                         **Welcome to the Touchscreen_edt5x06 wiki**
+                                 **Welcome to the Touchscreen_edt5x06 wiki**
 
 
 **INTRODUCTION**
